@@ -300,7 +300,7 @@ function App() {
                 to explore how software, research and education
                 can make everyday life better. We believe
                 innovation should be useful, accessible and
-                designed around people.
+                designed around people. Our commitment to continuous improvement includes software testing, performance optimization and reliable cloud deployment.
               </p>
 
               <button
@@ -376,7 +376,9 @@ function App() {
             <div className="about-grid">
               <div className="portrait-placeholder">
                 <img
-                  src="/profile.png"
+                  src="/profile.jpg"
+                  loading="lazy"
+                  decoding="async"
                   alt="Profile portrait"
                   className="profile-photo"
                 />

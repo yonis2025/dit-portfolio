@@ -29,3 +29,9 @@ dist/
 assignment3-backups/
 .env
 .env.local
+
+cypress/screenshots/
+
+cypress/videos/
+
+cypress/downloads/
