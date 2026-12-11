@@ -376,7 +376,9 @@ function App() {
             <div className="about-grid">
               <div className="portrait-placeholder">
                 <img
-                  src="/profile.png"
+                  src="/profile.jpg"
+                  loading="lazy"
+                  decoding="async"
                   alt="Profile portrait"
                   className="profile-photo"
                 />
